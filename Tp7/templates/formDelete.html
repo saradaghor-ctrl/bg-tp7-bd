@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Delete Person</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <form action="/deletePerson" method="POST">
+
+        <label for="form_id">ID:</label>
+        <input type="number" name="valId" id="form_id">
+
+        <div class="form-actions">
+            <button type="submit">Supprimer</button>
+            <button type="button" onclick="window.location.href='/'">Annuler</button>
+        </div>
+
+    </form>
+
+</body>
+</html>

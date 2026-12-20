@@ -1,0 +1,225 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background-color: #f0f0f0;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #333333;
+}
+
+body.page-index {
+    width: 900px;
+    max-width: calc(100% - 40px);
+    margin: 30px auto;
+    padding: 35px 30px 30px;
+    background-color: #ffffff;
+    border: 1px solid #e2e2e2;
+    font-size: 0;
+    text-align: right;
+}
+
+body.page-index h1 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2c3e50;
+    text-align: center;
+    margin: 0 0 30px;
+}
+
+body.page-index table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+}
+
+body.page-index th,
+body.page-index td {
+    border: none;
+    padding: 15px 12px;
+    text-align: center;
+    font-size: 15px;
+}
+
+body.page-index th {
+    background-color: #3d7cb4;
+    color: #ffffff;
+    font-weight: bold;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #ffffff;
+}
+
+body.page-index th:first-child { border-left: none; }
+body.page-index th:last-child  { border-right: none; }
+
+body.page-index th:nth-child(1) { width: 12%; }
+body.page-index th:nth-child(2) { width: 34%; }
+body.page-index th:nth-child(3) { width: 34%; }
+body.page-index th:nth-child(4) { width: 20%; }
+
+body.page-index td {
+    color: #333333;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+body.page-index tr:last-child td {
+    border-bottom: none;
+}
+
+body.page-index > p {
+    display: inline-block;
+    vertical-align: top;
+    width: 50%;
+    margin: 0;
+    padding: 15px 20px;
+    background-color: #f4f4f4;
+    border: 1px solid #dddddd;
+    border-top: none;
+    text-align: left;
+    font-size: 15px;
+    font-weight: normal;
+    color: #555555;
+}
+
+body.page-index > p + p {
+    margin-left: -1px;
+    text-align: right;
+}
+
+body.page-index button {
+    display: inline-block;
+    vertical-align: top;
+    margin: 22px 0 0 10px;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 0;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    color: #ffffff;
+    cursor: pointer;
+    transition: filter 0.15s ease;
+}
+
+body.page-index button:hover {
+    filter: brightness(0.88);
+}
+
+body.page-index button:nth-of-type(1) { background-color: #b8960b; }
+body.page-index button:nth-of-type(2) { background-color: #e0341c; }
+body.page-index button:nth-of-type(3) { background-color: #000000; }
+body.page-index button:nth-of-type(4) { background-color: #4caf26; }
+
+form {
+    width: 420px;
+    max-width: 100%;
+    margin: 30px auto;
+    padding: 28px 30px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 15px;
+    font-weight: normal;
+    color: #333333;
+}
+
+form input[type="text"],
+form input[type="number"] {
+    width: 100%;
+    padding: 9px 10px;
+    margin-bottom: 18px;
+    background-color: #ffffff;
+    border: 1px solid #aaaaaa;
+    border-radius: 0;
+    font-family: inherit;
+    font-size: 15px;
+    color: #333333;
+}
+
+form input[type="text"]:focus,
+form input[type="number"]:focus {
+    outline: none;
+    border-color: #1f6cb0;
+}
+
+.form-actions {
+    text-align: right;
+}
+
+form button {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 0 0 0 10px;
+    background-color: #1f6cb0;
+    color: #ffffff;
+    border: none;
+    border-radius: 0;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+form button:hover {
+    background-color: #175a94;
+}
+
+.json-box {
+    width: 760px;
+    max-width: 100%;
+    margin: 30px auto 0;
+    padding: 24px 26px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+}
+
+.json-box pre {
+    margin: 0;
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 14px;
+    color: #333333;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.json-actions {
+    width: 760px;
+    max-width: 100%;
+    margin: 0 auto;
+    text-align: right;
+}
+
+.json-actions button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 24px;
+    background-color: #1f6cb0;
+    color: #ffffff;
+    border: none;
+    border-radius: 0;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.json-actions button:hover {
+    background-color: #175a94;
+}

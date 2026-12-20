@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gestion des Personnes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="page-index">
+
+    <h1>Gestion des Personnes</h1>
+
+    <table border="1">
+        <tr>
+            <th>N°</th>
+            <th>Nom</th>
+            <th>Prénom</th>
+            <th>Points</th>
+        </tr>
+
+        {% for person in persons %}
+        <tr>
+            <td>{{ person[0] }}</td>
+            <td>{{ person[1] }}</td>
+            <td>{{ person[2] }}</td>
+            <td>{{ person[3] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    
+    <p>{{ persons|length }} ligne(s)</p>
+    <p>Total point(s) = {{ total_points }}</p>
+
+    <button onclick="window.location.href='/dataJson'">Console Tableau</button>
+
+    <button onclick="window.location.href='/formDelete'">Supprimer</button>
+
+     <button onclick="window.location.href='/formUpdate'">Modifier</button>
+
+    <button onclick="window.location.href='/formAdd'">Ajouter</button>
+
+</body>
+</html>

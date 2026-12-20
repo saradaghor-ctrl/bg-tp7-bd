@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>JSON Data</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="json-box">
+        <pre>{{ data }}</pre>
+    </div>
+
+    <div class="json-actions">
+        <button type="button" onclick="window.location.href='/'">Retour</button>
+    </div>
+
+</body>
+</html>
